@@ -1,0 +1,13 @@
+/* 10+2 Career Options pages (interest form + thanks) */
+.ci-grid { display: grid; grid-template-columns: 1fr; gap: .5rem; }
+@media (min-width: 560px) { .ci-grid { grid-template-columns: 1fr 1fr; } }
+.ci-opt { display: flex; gap: .55rem; align-items: flex-start; padding: .65rem .75rem; border: 1.5px solid var(--line); border-radius: 12px; background: #fff; cursor: pointer; min-height: 46px; overflow-wrap: anywhere; }
+.ci-opt input { margin-top: .25rem; accent-color: var(--teal); width: 18px; height: 18px; flex: 0 0 auto; }
+.ci-opt:has(input:checked) { border-color: var(--teal); background: var(--teal-soft); }
+textarea { width: 100%; font: inherit; padding: .7rem; border: 1.5px solid var(--line); border-radius: 12px; resize: vertical; min-height: 96px; }
+textarea:focus-visible { outline: 3px solid rgba(15,124,120,.35); outline-offset: 2px; }
+.ci-warn { background: var(--amber-soft); color: #6b4200; border-radius: 10px; padding: .55rem .7rem; font-size: .92rem; }
+.ci-summary { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--paper); border: 1px dashed var(--line); border-radius: 12px; padding: .8rem; font: 15px/1.5 var(--body); }
+.ci-out { margin-top: 1rem; }
+.ci-list { padding-left: 1.1rem; margin: 0; } .ci-list li { margin: .45rem 0; overflow-wrap: anywhere; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }

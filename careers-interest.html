@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14213d">
+<meta name="description" content="10+2 Career Options: tell us which routes you want next. No name, no phone, no sign-in. Your choices stay on your device.">
+<title>10+2 Career Options · Interest form · Teraminds Academy</title>
+<link rel="icon" href="logo-192.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="careers.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Teraminds Academy tests home"><img src="logo-192.png" alt="" width="36" height="36"><span>Teraminds <b>Academy</b></span></a>
+</header>
+<main id="app">
+  <section class="card hero">
+    <div class="eyebrow">10+2 Career Options · 10 ke Baad Kya?</div>
+    <h1>Which routes should we cover first?</h1>
+    <p class="tagline">Three quick taps. <b>No name, no phone number, no email, no sign-in.</b> Nothing is sent anywhere: your choices stay on this device. At the end you get a short summary you can paste into a YouTube comment, if you want to.</p>
+  </section>
+
+  <section class="card">
+    <h2>1 · Which class are you in?</h2>
+    <div class="ci-grid" role="radiogroup" aria-label="Your class">
+      <label class="ci-opt"><input type="radio" name="cls" value="Class 9 or below"> Class 9 or below</label>
+      <label class="ci-opt"><input type="radio" name="cls" value="Class 10"> Class 10</label>
+      <label class="ci-opt"><input type="radio" name="cls" value="Class 11"> Class 11</label>
+      <label class="ci-opt"><input type="radio" name="cls" value="Class 12"> Class 12</label>
+      <label class="ci-opt"><input type="radio" name="cls" value="Dropper / gap year"> Dropper / gap year</label>
+      <label class="ci-opt"><input type="radio" name="cls" value="Parent"> Parent</label>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>2 · Which routes interest you? <span class="muted small">(tick any)</span></h2>
+    <div class="ci-grid" id="streams">
+      <label class="ci-opt"><input type="checkbox" value="Defence (NDA, TES, Navy B.Tech)"> Defence (NDA, TES, Navy B.Tech)</label>
+      <label class="ci-opt"><input type="checkbox" value="Law (CLAT, AILET)"> Law (CLAT, AILET)</label>
+      <label class="ci-opt"><input type="checkbox" value="Design (NID, UCEED, NIFT)"> Design (NID, UCEED, NIFT)</label>
+      <label class="ci-opt"><input type="checkbox" value="Architecture (NATA, JEE Paper 2)"> Architecture (NATA, JEE Paper 2)</label>
+      <label class="ci-opt"><input type="checkbox" value="IIM after 12th (IPMAT, JIPMAT)"> IIM after 12th (IPMAT, JIPMAT)</label>
+      <label class="ci-opt"><input type="checkbox" value="Science gems (ISI, CMI, IISc, IISER, NISER)"> Science gems (ISI, CMI, IISc, IISER, NISER)</label>
+      <label class="ci-opt"><input type="checkbox" value="Specialist tech (data science, forensics, cyber, biotech)"> Specialist tech (data science, forensics, cyber, biotech)</label>
+      <label class="ci-opt"><input type="checkbox" value="Money careers (CA, CMA, CS, actuarial)"> Money careers (CA, CMA, CS, actuarial)</label>
+      <label class="ci-opt"><input type="checkbox" value="Hotel management + Merchant Navy"> Hotel management + Merchant Navy</label>
+      <label class="ci-opt"><input type="checkbox" value="Liberal arts, psychology, media (CUET)"> Liberal arts, psychology, media (CUET)</label>
+      <label class="ci-opt"><input type="checkbox" value="Skills route (ITI, diploma, apprenticeship)"> Skills route (ITI, diploma, apprenticeship)</label>
+      <label class="ci-opt"><input type="checkbox" value="Low-cost Europe"> Low-cost Europe</label>
+      <label class="ci-opt"><input type="checkbox" value="China + Asia scholarships"> China + Asia scholarships</label>
+      <label class="ci-opt"><input type="checkbox" value="MBBS abroad: the truth"> MBBS abroad: the truth</label>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>3 · One insight or suggestion <span class="muted small">(optional)</span></h2>
+    <p class="ci-warn" role="note"><b>Please don't type your name, phone number, email, school or address.</b> We don't need them, and anything that looks like a phone number or email is removed from your summary.</p>
+    <label class="sr-only" for="note">Your insight or suggestion</label>
+    <textarea id="note" maxlength="280" rows="4" placeholder="e.g. Please cover NIFT portfolio tips, or: what about B.Sc Agriculture?"></textarea>
+    <p class="muted small"><span id="count">0</span>/280</p>
+  </section>
+
+  <section class="card">
+    <button class="btn full" id="make" type="button">Make my summary</button>
+    <div id="out" class="ci-out" hidden>
+      <h2>Your summary</h2>
+      <pre id="summary" class="ci-summary" tabindex="0"></pre>
+      <p id="scrubbed" class="ci-warn" hidden>We removed something that looked like a phone number or email.</p>
+      <div class="row">
+        <button class="btn" id="copy" type="button">Copy summary</button>
+        <a class="btn secondary" href="https://youtu.be/Ikk2ss5Q77k" target="_blank" rel="noopener noreferrer">Open the video to comment</a>
+      </div>
+      <p class="muted small" id="copied" aria-live="polite"></p>
+      <p class="small">Paste it as a comment under the video. That's how we read it: we don't collect anything on this page. <a href="careers-thanks.html">Continue →</a></p>
+      <button class="btn ghost" id="clear" type="button">Clear my choices from this device</button>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>Teraminds Academy · free career guidance for Class 10-12 students and parents. Your choices are saved only in this browser (localStorage).</p>
+  <p class="links"><a href="https://www.youtube.com/@TeramindsLearningAcademy" target="_blank" rel="noopener noreferrer">YouTube @TeramindsLearningAcademy</a></p>
+</footer>
+<script src="careers.js"></script>
+</body>
+</html>
