@@ -350,35 +350,36 @@
   /* ---------- hub ---------- */
   var SUBJ_ORDER = ["maths", "science", "sst", "english", "hindi", "marathi", "ai"];
   /* ---------- for parents: how to read the readiness report ---------- */
-  var GUIDE_PDF = "readiness-report-guide.pdf";
+  var GUIDE_PDF = "readiness-report-guide.pdf", GUIDE_PDF_12 = "readiness-report-guide-class12.pdf";
   function renderParents() {
     stopTimer(); topbarTimer(); setTitle("For parents: how to read the readiness report"); document.body.classList.remove("print-view");
     function li(a) { return "<li>" + a + "</li>"; }
     app.innerHTML = '<article class="parents" id="parents">' +
       '<section class="card hero"><div class="eyebrow">For parents</div><h1>How to read your child\'s readiness report</h1>' +
       '<p class="tagline">One report shows where your child\'s time will help most. A calm 10-minute read together is enough.</p>' +
-      '<div class="row"><a class="btn" href="' + GUIDE_PDF + '" target="_blank" rel="noopener">Download the 1-page guide (PDF)</a><a class="btn secondary" href="#">See all tests</a></div></section>' +
+      '<div class="row"><a class="btn" href="' + GUIDE_PDF + '" target="_blank" rel="noopener">Download the 1-page Class 10 guide (PDF)</a><a class="btn secondary" href="' + GUIDE_PDF_12 + '" target="_blank" rel="noopener">Class 12 guide (PDF)</a><a class="btn secondary" href="#">See all tests</a></div></section>' +
 
       '<section class="card"><h2>What the test is</h2><ul class="pg">' +
-      li("A free board-pattern practice test per subject (Class 12: 36–40 questions, about 35–50 minutes). No sign-up.") +
+      li("<b>Class 10:</b> a free board-pattern practice test for every subject, plus chapter tests (35–40 questions, about 35–50 minutes each) and full Mock Papers (80 marks, 3 hours) for Maths, Science, Social Science, English and Hindi. No sign-up.") +
+      li("<b>Class 12:</b> one practice test per subject (36–40 questions, about 35–50 minutes), with a unit-wise report.") +
       li("Questions are original practice items modelled on the most-repeated question types in past CBSE papers. They are <b>not predictions</b> of this year's paper.") +
       li("Private by design: answers and reports stay on your child's own phone. To see the report on your phone, ask your child to use <b>Download report (PDF)</b> and share it.") +
       "</ul></section>" +
 
       '<section class="card"><h2>Read the report in this order</h2><ol class="pg steps">' +
       li("<b>Score and band.</b> Building (below 50%) · Getting there (50–79%) · Board-ready (80%+ and at least 60% on board-pattern and HOTS questions). It describes this one practice attempt, not board marks.") +
-      li("<b>Your top 3 focus areas.</b> The weakest units first. This is where the next week's time goes. Each has a link to the free Blueprint Short and PDF.") +
-      li("<b>By unit.</b> Each unit shows its board marks (CBSE curriculum 2026-27). A weak unit that carries many marks matters more than a weak small unit: <i>low % × high marks = start here</i>.") +
+      li("<b>Your top 3 focus areas.</b> The weakest chapters (Class 10) or units (Class 12) first. This is where the next week's time goes. Each has a link to its free video and worksheet.") +
+      li("<b>By subtopic or unit.</b> Class 10 shows a % for every chapter (subject test) or topic (chapter test). Class 12 also shows each unit's board marks (CBSE curriculum 2026-27). A weak chapter that carries many marks matters more than a weak small one: <i>low % × high marks = start here</i>.") +
       li("<b>By difficulty level.</b> L1 Recall · L2 Application · L3 Board-pattern (multi-step) · L4 HOTS. Low L1 means concepts need a re-read from NCERT. L1–L2 fine but L3–L4 low means more full, timed board-style practice.") +
       li("<b>Where you missed.</b> Every wrong answer with the correct answer and the reason. The best check: ask your child to explain two of these back to you.") +
       li("<b>Your progress on this test.</b> Retake after a week of work on the focus units. Green means a unit went up.") +
       "</ol></section>" +
 
       '<section class="card"><h2>A 4-week plan from one report</h2><ol class="pg weeks">' +
-      li("<b>Week 1 · Test and read.</b> Take the test once. Read the report together for 10 minutes. Write the top 3 focus units on paper. Revise focus unit #1 from NCERT and redo its missed questions.") +
-      li("<b>Week 2 · Fix units #2 and #3.</b> NCERT first, then the most-repeated question types for those units (Blueprint PDF). Two timed practice blocks of 30–40 minutes.") +
+      li("<b>Week 1 · Test and read.</b> Take the test once. Read the report together for 10 minutes. Write the top 3 focus chapters on paper. Revise #1 from NCERT and redo its missed questions.") +
+      li("<b>Week 2 · Fix #2 and #3.</b> NCERT first, then the chapter video, free worksheet and chapter test for each. Two timed practice blocks of 30–40 minutes.") +
       li("<b>Week 3 · Retake and compare.</b> Retake the test. Check the progress table. The new top 3 becomes this week's list. Add one CBSE sample paper (cbseacademic.nic.in) in a 3-hour sitting.") +
-      li("<b>Week 4 · Board-pattern practice.</b> Work on L3–L4 questions and full answers. Keep a one-page mistakes list. Repeat the cycle for the next subject by exam date.") +
+      li("<b>Week 4 · Board-pattern practice.</b> Sit a full Mock Paper where there is one, or work on L3–L4 questions and full answers. Keep a one-page mistakes list. Repeat the cycle for the next subject by exam date.") +
       "</ol></section>" +
 
       '<section class="card"><h2>What to say, and what not to say</h2><div class="saygrid"><div class="say"><h3>Helps</h3><ul>' +
@@ -390,7 +391,7 @@
       "</ul></div></div></section>" +
 
       '<section class="card"><p class="small muted">Independent revision aid, not an official CBSE resource. Exam dates and unit marks are from the CBSE date sheet (06.11.2026) and the CBSE curriculum 2026-27. Practice for readiness only; no promise of marks.</p>' +
-      '<div class="row"><a class="btn" href="' + GUIDE_PDF + '" target="_blank" rel="noopener">Download the guide (PDF)</a><a class="btn secondary" href="#">All tests</a></div></section></article>';
+      '<div class="row"><a class="btn" href="' + GUIDE_PDF + '" target="_blank" rel="noopener">Download the Class 10 guide (PDF)</a><a class="btn secondary" href="' + GUIDE_PDF_12 + '" target="_blank" rel="noopener">Class 12 guide (PDF)</a><a class="btn secondary" href="#">All tests</a></div></section></article>';
     scrollTo(0, 0);
   }
 
@@ -430,7 +431,7 @@
           '<ul class="plain">' + ready12.map(function (t) { return card(t, false); }).join("") + "</ul></section>" : "") +
         '<section id="for-parents" class="hubsec"><h2 class="sechead">For parents</h2><div class="card parentcard"><div class="eyebrow">Readiness report guide</div>' +
         '<h2>How to read your child\'s report, and a 4-week plan from it</h2><p class="muted small">Score bands, unit-wise marks, top-3 focus areas, what to say (and not say) at home. 1 page, free.</p>' +
-        '<div class="row"><a class="btn" href="#parents">Read the guide</a><a class="btn secondary" href="' + GUIDE_PDF + '" target="_blank" rel="noopener">Download PDF</a></div></div></section>';
+        '<div class="row"><a class="btn" href="#parents">Read the guide</a><a class="btn secondary" href="' + GUIDE_PDF + '" target="_blank" rel="noopener">Class 10 PDF</a><a class="btn secondary" href="' + GUIDE_PDF_12 + '" target="_blank" rel="noopener">Class 12 PDF</a></div></div></section>';
       $all(".jump a").forEach(function (a) {
         var tgt = { "#mocks": "mock-papers", "#readiness-list": "readiness", "#class12-list": "class12" }[a.getAttribute("href")];
         if (tgt) a.addEventListener("click", function (e) { e.preventDefault(); var el = document.getElementById(tgt); if (el) el.scrollIntoView({ behavior: "smooth" }); });
@@ -1242,7 +1243,7 @@
     $all('a[href^="#"]', node).forEach(function (a) { a.removeAttribute("href"); });
     var html = '<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
       "<title>Report · " + esc(test.short_title || test.id) + " · " + esc(fmtDate(att.date)) + "</title><style>" + collectCSS() +
-      "</style></head><body><main>" + node.outerHTML + '<footer class="site-footer"><p>Independent revision aid, not an official CBSE resource. Produced with AI assistance.</p>' +
+      "</style></head><body><main>" + node.outerHTML + '<footer class="site-footer"><p>Independent revision aid, not an official CBSE resource.</p>' +
       '<p><a href="' + LINKS.youtube + '">YouTube @TeramindsLearningAcademy</a> · <a href="' + LINKS.worksheets + '">Free worksheets</a></p></footer></main></body></html>';
     download("teraminds-report-" + test.id + "-" + att.date.slice(0, 10) + ".html", html, "text/html");
   }
