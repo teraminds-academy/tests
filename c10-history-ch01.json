@@ -1,0 +1,786 @@
+{
+ "schema": 1,
+ "id": "c10-history-ch01",
+ "version": 1,
+ "title": "Board-pattern readiness test — most-repeated question types",
+ "chapter": "CBSE Class 10 History · Chapter 1 The Rise of Nationalism in Europe (NCERT reprint 2026-27)",
+ "short_title": "Class 10 History · Ch 1 The Rise of Nationalism in Europe",
+ "tagline": "Practice questions modelled on past CBSE papers; not predictions of this year's paper.",
+ "disclaimer": "Original questions modelled on question types that have repeated in CBSE board papers 2023-2026 and the Sample Question Papers 2025-26 and 2026-27. They are practice for readiness, not a forecast of what will appear in any exam.",
+ "instructions": "40 questions. MCQ and assertion-reason: choose one option.",
+ "suggested_minutes": 35,
+ "video_url": null,
+ "worksheet_url": "https://drive.google.com/drive/folders/1fHevoVaogsYQGLGq00K5iakx-DyG2SFS",
+ "levels": {
+  "L1": {
+   "label": "Recall",
+   "name": "recall"
+  },
+  "L2": {
+   "label": "Application",
+   "name": "application"
+  },
+  "L3": {
+   "label": "Board-pattern",
+   "name": "board-pattern multi-step"
+  },
+  "L4": {
+   "label": "HOTS",
+   "name": "HOTS / competency"
+  }
+ },
+ "patterns": {
+  "T1": "Chronology",
+  "T2": "Who / what / where (1 mark)",
+  "T3": "Assertion-reason",
+  "T4": "Statement / match",
+  "T5": "Picture / allegory",
+  "T6": "Cause and effect",
+  "T7": "Source-based"
+ },
+ "subtopics": {
+  "S1": {
+   "name": "Sorrieu's print and the idea of a nation-state",
+   "tip": "Sorrieu, a French artist, made four prints in 1848: peoples march in national groups past the Statue of Liberty, led by the USA and Switzerland. Nation-state = rulers and citizens share one identity.",
+   "ncert": "NCERT Fig. 1, chapter opening"
+  },
+  "S2": {
+   "name": "French Revolution and Napoleon",
+   "tip": "1789: la patrie and le citoyen, tricolour replaced the royal standard, Estates General became the National Assembly. Napoleonic Code (1804): equality before law, right to property, feudalism ended; heavy taxes, censorship and conscription turned people hostile.",
+   "ncert": "NCERT §1"
+  },
+  "S3": {
+   "name": "Liberalism and the Zollverein",
+   "tip": "Liberalism (liber = free): individual freedom, equality before law, vote only for property-owning men. Zollverein (1834), set up at Prussia's initiative, removed tariff barriers and cut currencies from over thirty to two.",
+   "ncert": "NCERT §2.2"
+  },
+  "S4": {
+   "name": "1815: Vienna and conservatism",
+   "tip": "Vienna 1815, hosted by Austrian Chancellor Metternich: Bourbons restored, France lost Napoleon's territories, the 39-state German Confederation left untouched. Conservatism = keep monarchy, Church and tradition.",
+   "ncert": "NCERT §2.3"
+  },
+  "S5": {
+   "name": "Revolutionaries and the Greek war",
+   "tip": "Mazzini: Carbonari member, founded Young Italy (Marseilles) and Young Europe (Berne). Greek war of independence from 1821; Treaty of Constantinople (1832) recognised Greece as independent.",
+   "ncert": "NCERT §2.4, §3"
+  },
+  "S6": {
+   "name": "Romanticism, language and folk culture",
+   "tip": "Romantics used folk songs, poetry and dance to build national feeling (Herder: volksgeist; the Grimm brothers). In Poland, after the 1831 rising was crushed, the Polish language became a weapon of resistance.",
+   "ncert": "NCERT §3.1"
+  },
+  "S7": {
+   "name": "1848: hunger, hardship and the liberals",
+   "tip": "1830s: food shortage, unemployment, cheap English imports; 1845 Silesian weavers. 1848 Frankfurt Parliament: 831 elected representatives in St Paul's Church; Friedrich Wilhelm IV of Prussia rejected the crown.",
+   "ncert": "NCERT §3.2–3.3"
+  },
+  "S8": {
+   "name": "Unification of Germany and Italy; Britain",
+   "tip": "Germany: Bismarck (chief minister of Prussia) used the army and bureaucracy; three wars; William I proclaimed Kaiser at Versailles, 18 Jan 1871. Italy: Mazzini (Young Italy), Cavour, Garibaldi's Red Shirts, Victor Emmanuel II king in 1861; Rome joined 1870. Britain: Act of Union 1707.",
+   "ncert": "NCERT §4.1–4.3"
+  },
+  "S9": {
+   "name": "Visualising the nation",
+   "tip": "A nation shown as a female allegory, not a real woman. Marianne (France): red cap, tricolour, cockade. Germania: crown of oak leaves = heroism; broken chains = freedom.",
+   "ncert": "NCERT §5, Box 3"
+  },
+  "S10": {
+   "name": "Nationalism, imperialism and the Balkans",
+   "tip": "After 1871 the Balkans (declining Ottoman rule, Slav nationalism, big-power rivalry) became the flashpoint leading to the First World War. Learn the dates in order.",
+   "ncert": "NCERT §6"
+  }
+ },
+ "questions": [
+  {
+   "id": "q01",
+   "subtopic": "S1",
+   "level": "L1",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "Frédéric Sorrieu, who prepared prints of 'democratic and social Republics' in 1848, was a:",
+   "answer": "D",
+   "explanation": "NCERT Fig. 1: a French artist, 1848.",
+   "remediation": "Video part 1.",
+   "options": [
+    "German philosopher",
+    "Italian revolutionary",
+    "British poet",
+    "French artist"
+   ]
+  },
+  {
+   "id": "q02",
+   "subtopic": "S1",
+   "level": "L2",
+   "pattern": "T5",
+   "type": "mcq",
+   "question": "In Sorrieu's first print, which two countries lead the procession because they were already nation-states?",
+   "answer": "A",
+   "explanation": "They lead, way past the statue of Liberty.",
+   "remediation": "Video part 1.",
+   "options": [
+    "USA and Switzerland",
+    "France and Germany",
+    "Britain and Russia",
+    "Italy and Austria"
+   ]
+  },
+  {
+   "id": "q03",
+   "subtopic": "S1",
+   "level": "L2",
+   "pattern": "T5",
+   "type": "mcq",
+   "question": "In Sorrieu's print, what lies on the ground in the foreground?",
+   "answer": "B",
+   "explanation": "NCERT Fig. 1 description.",
+   "remediation": "Video part 1.",
+   "options": [
+    "Broken printing presses",
+    "Shattered remains of symbols of absolutist institutions",
+    "Flags of the German states",
+    "Weapons of the French army"
+   ]
+  },
+  {
+   "id": "q04",
+   "subtopic": "S1",
+   "level": "L3",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "The Germans in Sorrieu's 1848 print carry a black, red and gold flag. Why is this surprising?",
+   "answer": "D",
+   "explanation": "The flag expressed liberal hopes in 1848 to unify the German-speaking principalities.",
+   "remediation": "Video part 1.",
+   "options": [
+    "Germany had already become an empire",
+    "The flag was French",
+    "Germany had no flag of its own",
+    "Germany was not yet a united nation"
+   ]
+  },
+  {
+   "id": "q05",
+   "subtopic": "S2",
+   "level": "L1",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "The first clear expression of nationalism came with:",
+   "answer": "A",
+   "explanation": "NCERT section 1.",
+   "remediation": "Video part 2.",
+   "options": [
+    "the French Revolution of 1789",
+    "the Congress of Vienna",
+    "the Greek war of independence",
+    "the unification of Italy"
+   ]
+  },
+  {
+   "id": "q06",
+   "subtopic": "S2",
+   "level": "L2",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "Which of these was NOT a measure of the French revolutionaries to create a collective identity?",
+   "answer": "A",
+   "explanation": "The tricolour replaced the royal standard.",
+   "remediation": "Video part 2.",
+   "options": [
+    "Restoring the royal standard as the national flag",
+    "French as the common language of the nation",
+    "Ideas of la patrie and le citoyen",
+    "A uniform system of weights and measures"
+   ]
+  },
+  {
+   "id": "q07",
+   "subtopic": "S2",
+   "level": "L2",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "The Civil Code of 1804 is usually known as the:",
+   "answer": "C",
+   "explanation": "NCERT section 1.",
+   "remediation": "Video part 2.",
+   "options": [
+    "Prussian Code",
+    "Vienna Code",
+    "Napoleonic Code",
+    "Frankfurt Code"
+   ]
+  },
+  {
+   "id": "q08",
+   "subtopic": "S2",
+   "level": "L3",
+   "pattern": "T6",
+   "type": "mcq",
+   "question": "Why did people in areas conquered by France turn hostile to French rule?",
+   "answer": "C",
+   "explanation": "These outweighed the advantages of the administrative changes.",
+   "remediation": "Video part 2: the welcome turned hostile.",
+   "options": [
+    "Improved transport and communication",
+    "The abolition of guild restrictions",
+    "Increased taxation, censorship and forced conscription",
+    "Freeing peasants from serfdom"
+   ]
+  },
+  {
+   "id": "q09",
+   "subtopic": "S2",
+   "level": "L3",
+   "pattern": "T3",
+   "type": "ar",
+   "question": "Choose the correct option.",
+   "answer": "A",
+   "explanation": "Both are in NCERT and R explains A.",
+   "remediation": "Video part 2.",
+   "assertion": "The Civil Code of 1804 established equality before the law.",
+   "reason": "It did away with all privileges based on birth.",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ]
+  },
+  {
+   "id": "q10",
+   "subtopic": "S3",
+   "level": "L1",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "The term 'liberalism' derives from the Latin root 'liber', which means:",
+   "answer": "C",
+   "explanation": "NCERT 2.2.",
+   "remediation": "Video part 3.",
+   "options": [
+    "people",
+    "nation",
+    "free",
+    "law"
+   ]
+  },
+  {
+   "id": "q11",
+   "subtopic": "S3",
+   "level": "L3",
+   "pattern": "T3",
+   "type": "ar",
+   "question": "Choose the correct option.",
+   "answer": "D",
+   "explanation": "A is false; R is true.",
+   "remediation": "Video part 3 and board trap 2.",
+   "assertion": "In revolutionary France, equality before the law meant that every adult had the right to vote.",
+   "reason": "The right to vote was granted exclusively to property-owning men.",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ]
+  },
+  {
+   "id": "q12",
+   "subtopic": "S3",
+   "level": "L2",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "At whose initiative was the Zollverein (customs union) formed in 1834?",
+   "answer": "A",
+   "explanation": "Joined by most German states (a 2024 board A-R type).",
+   "remediation": "Video part 3.",
+   "options": [
+    "Prussia",
+    "Britain",
+    "Austria",
+    "France"
+   ]
+  },
+  {
+   "id": "q13",
+   "subtopic": "S3",
+   "level": "L2",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "The Zollverein reduced the number of currencies in the German states from over thirty to:",
+   "answer": "C",
+   "explanation": "NCERT 2.2.",
+   "remediation": "Video part 3.",
+   "options": [
+    "ten",
+    "five",
+    "two",
+    "one"
+   ]
+  },
+  {
+   "id": "q14",
+   "subtopic": "S3",
+   "level": "L3",
+   "pattern": "T6",
+   "type": "mcq",
+   "question": "A merchant travelling from Hamburg to Nuremberg in 1833 had to pass through how many customs barriers?",
+   "answer": "C",
+   "explanation": "About 5% duty at each of 11 barriers.",
+   "remediation": "Video part 3.",
+   "options": [
+    "5",
+    "30",
+    "11",
+    "39"
+   ]
+  },
+  {
+   "id": "q15",
+   "subtopic": "S4",
+   "level": "L1",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "Who hosted the Congress of Vienna in 1815?",
+   "answer": "B",
+   "explanation": "Austrian Chancellor (a 2024 board 1-mark type).",
+   "remediation": "Video part 4 and board trap 1.",
+   "options": [
+    "Giuseppe Mazzini",
+    "Duke Metternich",
+    "Napoleon",
+    "Otto von Bismarck"
+   ]
+  },
+  {
+   "id": "q16",
+   "subtopic": "S4",
+   "level": "L2",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "Which of the following was a provision of the Treaty of Vienna, 1815?",
+   "answer": "A",
+   "explanation": "The 39-state confederation was left untouched; France lost its annexed territories.",
+   "remediation": "Video part 4.",
+   "options": [
+    "The Bourbon dynasty was restored to power",
+    "The German confederation of 39 states was dissolved",
+    "Italy was unified under Sardinia-Piedmont",
+    "France kept its annexed territories"
+   ]
+  },
+  {
+   "id": "q17",
+   "subtopic": "S4",
+   "level": "L3",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "Conservative regimes set up in 1815 imposed censorship mainly to:",
+   "answer": "A",
+   "explanation": "SQP 2026-27 Q1 type.",
+   "remediation": "Video part 4.",
+   "options": [
+    "restrict ideas of liberty and freedom linked to the French Revolution",
+    "spread the Civil Code",
+    "encourage free newspapers",
+    "promote the Zollverein"
+   ]
+  },
+  {
+   "id": "q18",
+   "subtopic": "S4",
+   "level": "L2",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "After the defeat of Napoleon in 1815, European governments were driven by a spirit of:",
+   "answer": "B",
+   "explanation": "A 2023 board 1-mark type.",
+   "remediation": "Video part 4.",
+   "options": [
+    "romanticism",
+    "conservatism",
+    "liberalism",
+    "socialism"
+   ]
+  },
+  {
+   "id": "q19",
+   "subtopic": "S5",
+   "level": "L1",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "Giuseppe Mazzini founded which two underground societies?",
+   "answer": "D",
+   "explanation": "He was a member of the Carbonari; he founded Young Italy (Marseilles) and Young Europe (Berne).",
+   "remediation": "Video part 5.",
+   "options": [
+    "Carbonari and Jacobins",
+    "Zollverein and Young Italy",
+    "Red Shirts and Young Europe",
+    "Young Italy and Young Europe"
+   ]
+  },
+  {
+   "id": "q20",
+   "subtopic": "S5",
+   "level": "L2",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "Metternich described which person as 'the most dangerous enemy of our social order'?",
+   "answer": "B",
+   "explanation": "NCERT 2.4.",
+   "remediation": "Video part 5.",
+   "options": [
+    "Otto von Bismarck",
+    "Giuseppe Mazzini",
+    "Lord Byron",
+    "Cavour"
+   ]
+  },
+  {
+   "id": "q21",
+   "subtopic": "S5",
+   "level": "L2",
+   "pattern": "T1",
+   "type": "mcq",
+   "question": "The Greek struggle for independence began in:",
+   "answer": "B",
+   "explanation": "1832 is the Treaty of Constantinople.",
+   "remediation": "Video part 5.",
+   "options": [
+    "1815",
+    "1821",
+    "1832",
+    "1848"
+   ]
+  },
+  {
+   "id": "q22",
+   "subtopic": "S5",
+   "level": "L3",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "Which treaty recognised Greece as an independent nation?",
+   "answer": "B",
+   "explanation": "NCERT section 3.",
+   "remediation": "Video part 5.",
+   "options": [
+    "Treaty of Vienna, 1815",
+    "Treaty of Constantinople, 1832",
+    "Act of Union, 1707",
+    "Treaty of Versailles, 1871"
+   ]
+  },
+  {
+   "id": "q23",
+   "subtopic": "S6",
+   "level": "L1",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "Johann Gottfried Herder belonged to which school of thought?",
+   "answer": "D",
+   "explanation": "A 2024 board 1-mark type.",
+   "remediation": "Video part 6.",
+   "options": [
+    "Socialism",
+    "Conservatism",
+    "Liberalism",
+    "Romanticism"
+   ]
+  },
+  {
+   "id": "q24",
+   "subtopic": "S6",
+   "level": "L2",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "According to Herder, true German culture was to be found among:",
+   "answer": "A",
+   "explanation": "Folk songs, poetry and dances popularised the volksgeist.",
+   "remediation": "Video part 6.",
+   "options": [
+    "the common people (das volk)",
+    "the Church",
+    "the aristocracy",
+    "the Prussian army"
+   ]
+  },
+  {
+   "id": "q25",
+   "subtopic": "S6",
+   "level": "L3",
+   "pattern": "T6",
+   "type": "mcq",
+   "question": "In Poland, the clergy used the Polish language in Church gatherings because:",
+   "answer": "B",
+   "explanation": "After the 1831 rebellion was crushed (NCERT 3.1).",
+   "remediation": "Video part 6.",
+   "options": [
+    "the Pope ordered it",
+    "it was a weapon of national resistance against Russian dominance",
+    "Russian was banned by the Tsar",
+    "Poland was a united republic"
+   ]
+  },
+  {
+   "id": "q26",
+   "subtopic": "S7",
+   "level": "L2",
+   "pattern": "T6",
+   "type": "mcq",
+   "question": "Which was a cause of hardship in Europe in the 1830s?",
+   "answer": "B",
+   "explanation": "Also stiff competition from cheap English imports.",
+   "remediation": "Video part 7.",
+   "options": [
+    "Abolition of all feudal dues",
+    "More seekers of jobs than employment",
+    "Shortage of machine-made goods",
+    "Fall in population"
+   ]
+  },
+  {
+   "id": "q27",
+   "subtopic": "S7",
+   "level": "L2",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "The Frankfurt parliament of 18 May 1848 met in:",
+   "answer": "D",
+   "explanation": "831 elected representatives.",
+   "remediation": "Video part 7.",
+   "options": [
+    "the Sorbonne",
+    "the Hall of Mirrors",
+    "the Palace of Vienna",
+    "the Church of St Paul"
+   ]
+  },
+  {
+   "id": "q28",
+   "subtopic": "S7",
+   "level": "L3",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "Who rejected the crown offered by the Frankfurt parliament?",
+   "answer": "B",
+   "explanation": "He then joined other monarchs to oppose the assembly.",
+   "remediation": "Video part 7.",
+   "options": [
+    "William I",
+    "Friedrich Wilhelm IV, King of Prussia",
+    "Louis Philippe",
+    "Victor Emmanuel II"
+   ]
+  },
+  {
+   "id": "q29",
+   "subtopic": "S7",
+   "level": "L3",
+   "pattern": "T3",
+   "type": "ar",
+   "question": "Choose the correct option.",
+   "answer": "A",
+   "explanation": "Both are in NCERT 3.3 and R explains A.",
+   "remediation": "Video part 7.",
+   "assertion": "Women were admitted to the Frankfurt parliament only as observers in the visitors' gallery.",
+   "reason": "Women were denied suffrage rights during the election of the Assembly.",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ]
+  },
+  {
+   "id": "q30",
+   "subtopic": "S8",
+   "level": "L1",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "Who was the architect of German unification?",
+   "answer": "A",
+   "explanation": "Chief minister of Prussia, with the army and bureaucracy.",
+   "remediation": "Video part 8 and board trap 3.",
+   "options": [
+    "Otto von Bismarck",
+    "Garibaldi",
+    "Metternich",
+    "William I"
+   ]
+  },
+  {
+   "id": "q31",
+   "subtopic": "S8",
+   "level": "L2",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "William I was proclaimed German Emperor in January 1871 at:",
+   "answer": "C",
+   "explanation": "Hall of Mirrors, Palace of Versailles, 18 January 1871.",
+   "remediation": "Video part 8.",
+   "options": [
+    "Frankfurt",
+    "Vienna",
+    "Versailles",
+    "Berlin"
+   ]
+  },
+  {
+   "id": "q32",
+   "subtopic": "S8",
+   "level": "L2",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "In mid-19th-century Italy, the only one of the seven states ruled by an Italian princely house was:",
+   "answer": "B",
+   "explanation": "NCERT 4.2.",
+   "remediation": "Video part 9.",
+   "options": [
+    "Lombardy",
+    "Sardinia-Piedmont",
+    "the Papal States",
+    "Kingdom of the Two Sicilies"
+   ]
+  },
+  {
+   "id": "q33",
+   "subtopic": "S8",
+   "level": "L3",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "Which statement about Cavour is correct?",
+   "answer": "A",
+   "explanation": "Mazzini founded Young Italy; Garibaldi led the Red Shirts; Victor Emmanuel II was king.",
+   "remediation": "Video part 9 and board trap 4.",
+   "options": [
+    "He was neither a revolutionary nor a democrat",
+    "He was the king of united Italy",
+    "He founded Young Italy",
+    "He led the Red Shirts"
+   ]
+  },
+  {
+   "id": "q34",
+   "subtopic": "S8",
+   "level": "L3",
+   "pattern": "T1",
+   "type": "mcq",
+   "question": "According to the NCERT map of Italy after unification, which region joined in 1866?",
+   "answer": "D",
+   "explanation": "A 2025 board 1-mark type (Papal States joined in 1870).",
+   "remediation": "Video part 9.",
+   "options": [
+    "Papal State",
+    "Sardinia",
+    "Kingdom of the Two Sicilies",
+    "Venetia"
+   ]
+  },
+  {
+   "id": "q35",
+   "subtopic": "S8",
+   "level": "L3",
+   "pattern": "T3",
+   "type": "ar",
+   "question": "Choose the correct option.",
+   "answer": "A",
+   "explanation": "NCERT 4.3 (a 2024 board A-R type).",
+   "remediation": "Video part 10.",
+   "assertion": "The Act of Union of 1707 formed the United Kingdom of Great Britain.",
+   "reason": "Through it, England was able to impose its influence on Scotland.",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ]
+  },
+  {
+   "id": "q36",
+   "subtopic": "S9",
+   "level": "L1",
+   "pattern": "T5",
+   "type": "mcq",
+   "question": "Marianne was the female allegory of:",
+   "answer": "D",
+   "explanation": "Red cap, tricolour, cockade.",
+   "remediation": "Video part 11.",
+   "options": [
+    "Italy",
+    "Britain",
+    "Germany",
+    "France"
+   ]
+  },
+  {
+   "id": "q37",
+   "subtopic": "S9",
+   "level": "L2",
+   "pattern": "T5",
+   "type": "mcq",
+   "question": "In Veit's Germania, the crown of oak leaves stands for:",
+   "answer": "A",
+   "explanation": "Box 3: oak = heroism.",
+   "remediation": "Video part 11.",
+   "options": [
+    "heroism",
+    "readiness to fight",
+    "being freed",
+    "willingness to make peace"
+   ]
+  },
+  {
+   "id": "q38",
+   "subtopic": "S9",
+   "level": "L3",
+   "pattern": "T5",
+   "type": "mcq",
+   "question": "Which statement about Marianne is NOT true?",
+   "answer": "A",
+   "explanation": "An allegory, not a real woman (a 2023 board 1-mark type).",
+   "remediation": "Video part 11 and board trap 5.",
+   "options": [
+    "She was a real woman who fought in the French Revolution",
+    "Her images were marked on coins and stamps",
+    "She was a symbol of national unity",
+    "Her characteristics included the red cap and the tricolour"
+   ]
+  },
+  {
+   "id": "q39",
+   "subtopic": "S10",
+   "level": "L2",
+   "pattern": "T6",
+   "type": "mcq",
+   "question": "The most serious source of nationalist tension in Europe after 1871 was:",
+   "answer": "B",
+   "explanation": "NCERT section 6.",
+   "remediation": "Video part 12.",
+   "options": [
+    "Scandinavia",
+    "the Balkans",
+    "Switzerland",
+    "the Iberian peninsula"
+   ]
+  },
+  {
+   "id": "q40",
+   "subtopic": "S10",
+   "level": "L4",
+   "pattern": "T1",
+   "type": "mcq",
+   "question": "Arrange in chronological order: I. Napoleonic wars begin II. Treaty of Vienna III. Greek struggle for independence begins IV. Slav nationalism gathers force in the Habsburg and Ottoman empires",
+   "answer": "C",
+   "explanation": "1797, 1815, 1821, 1905 (a 2023 board type).",
+   "remediation": "Video board question 1.",
+   "options": [
+    "II, I, III, IV",
+    "III, II, I, IV",
+    "I, II, III, IV",
+    "IV, II, III, I"
+   ]
+  }
+ ],
+ "class": "10",
+ "subject": "Social Science",
+ "board": "CBSE"
+}

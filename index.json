@@ -256,6 +256,31 @@
    "suggested_minutes": 40
   },
   {
+   "id": "c10-history-ch01",
+   "title": "Board-pattern readiness test — most-repeated question types",
+   "short_title": "Class 10 History · Ch 1 The Rise of Nationalism in Europe",
+   "chapter": "CBSE Class 10 History · Chapter 1 The Rise of Nationalism in Europe (NCERT reprint 2026-27)",
+   "class": "10",
+   "subject": "Social Science",
+   "version": 1,
+   "kind": "readiness",
+   "subject_key": "sst",
+   "sub_chapter": {
+    "S1": "h1",
+    "S2": "h1",
+    "S3": "h1",
+    "S4": "h1",
+    "S5": "h1",
+    "S6": "h1",
+    "S7": "h1",
+    "S8": "h1",
+    "S9": "h1",
+    "S10": "h1"
+   },
+   "questions": 40,
+   "suggested_minutes": 35
+  },
+  {
    "id": "c10-history",
    "title": "Board-pattern readiness test — most-repeated question types",
    "short_title": "Class 10 History · Crash Revision 2027",
@@ -670,6 +695,30 @@
    },
    "questions": 40,
    "suggested_minutes": 50
+  },
+  {
+   "id": "c10-science-ch01",
+   "title": "Board-pattern readiness test — most-repeated question types",
+   "short_title": "Class 10 Science · Ch 1 Chemical Reactions and Equations",
+   "chapter": "CBSE Class 10 Science · Chapter 1 Chemical Reactions and Equations (NCERT reprint 2026-27)",
+   "class": "10",
+   "subject": "Science",
+   "version": 1,
+   "kind": "readiness",
+   "subject_key": "science",
+   "sub_chapter": {
+    "S1": "ch01",
+    "S2": "ch01",
+    "S3": "ch01",
+    "S4": "ch01",
+    "S5": "ch01",
+    "S6": "ch01",
+    "S7": "ch01",
+    "S8": "ch01",
+    "S9": "ch01"
+   },
+   "questions": 40,
+   "suggested_minutes": 35
   },
   {
    "id": "c10-science",

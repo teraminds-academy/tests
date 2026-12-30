@@ -1,0 +1,745 @@
+{
+ "schema": 1,
+ "id": "c10-science-ch01",
+ "version": 1,
+ "title": "Board-pattern readiness test — most-repeated question types",
+ "chapter": "CBSE Class 10 Science · Chapter 1 Chemical Reactions and Equations (NCERT reprint 2026-27)",
+ "short_title": "Class 10 Science · Ch 1 Chemical Reactions and Equations",
+ "tagline": "Practice questions modelled on past CBSE papers; not predictions of this year's paper.",
+ "disclaimer": "Original questions modelled on question types that have repeated in CBSE board papers 2023-2026 and the Sample Question Papers 2025-26 and 2026-27. They are practice for readiness, not predictions of what will appear in any exam.",
+ "instructions": "40 questions. MCQ and assertion-reason: choose one option. Numeric: type a whole number.",
+ "suggested_minutes": 35,
+ "video_url": null,
+ "worksheet_url": null,
+ "levels": {
+  "L1": {
+   "label": "Recall",
+   "name": "recall"
+  },
+  "L2": {
+   "label": "Application",
+   "name": "application"
+  },
+  "L3": {
+   "label": "Board-pattern",
+   "name": "board-pattern multi-step"
+  },
+  "L4": {
+   "label": "HOTS",
+   "name": "HOTS / competency"
+  }
+ },
+ "patterns": {
+  "T1": "Signs of a reaction / physical vs chemical change",
+  "T2": "Write, balance or correct an equation",
+  "T3": "Combination · exothermic",
+  "T4": "Decomposition by heat, light or electricity",
+  "T5": "Displacement and reactivity",
+  "T6": "Double displacement · precipitate",
+  "T7": "Identify oxidised / reduced (redox)",
+  "T8": "Corrosion and rancidity",
+  "T9": "Assertion-Reason on reaction types"
+ },
+ "subtopics": {
+  "S1": {
+   "name": "Signs of a reaction and the NCERT activities",
+   "tip": "Four signs: change in state, colour, temperature, or a gas. Mg burns with a dazzling white flame → white MgO; Pb(NO₃)₂ + KI → yellow PbI₂.",
+   "ncert": "NCERT Activities 1.1–1.3"
+  },
+  "S2": {
+   "name": "Writing and balancing equations",
+   "tip": "Count every atom on both sides; change coefficients, never formulas (4H₂O, not H₂O₄). State symbols (s), (l), (g), (aq).",
+   "ncert": "NCERT 1.1.1–1.1.2, Eq. 1.4–1.10"
+  },
+  "S3": {
+   "name": "Combination and exothermic reactions",
+   "tip": "Combination: one product (CaO + H₂O → Ca(OH)₂ + heat). Exothermic = heat given out: burning, respiration, compost.",
+   "ncert": "NCERT 1.2.1, Activity 1.4"
+  },
+  "S4": {
+   "name": "Decomposition (heat, light, electricity)",
+   "tip": "Decomposition needs heat (FeSO₄, CaCO₃, Pb(NO₃)₂), electricity (water: H₂ double volume, mass 1 : 8) or light (AgCl, AgBr). Energy absorbed → endothermic.",
+   "ncert": "NCERT 1.2.2, Activities 1.5–1.8"
+  },
+  "S5": {
+   "name": "Displacement",
+   "tip": "A more reactive metal displaces a less reactive one: Fe + CuSO₄ → FeSO₄ + Cu. Fe cannot displace Mg or Zn.",
+   "ncert": "NCERT 1.2.3, Activity 1.9"
+  },
+  "S6": {
+   "name": "Double displacement and precipitation",
+   "tip": "Double displacement = exchange of ions; an insoluble product = precipitate (BaSO₄ white, PbI₂ yellow).",
+   "ncert": "NCERT 1.2.4, Activity 1.10"
+  },
+  "S7": {
+   "name": "Oxidation and reduction",
+   "tip": "Oxidation: gain of O or loss of H. Reduction: loss of O or gain of H. In CuO + H₂ → Cu + H₂O, CuO is reduced and H₂ oxidised.",
+   "ncert": "NCERT 1.2.5, Activity 1.11"
+  },
+  "S8": {
+   "name": "Corrosion and rancidity",
+   "tip": "Corrosion: rust (iron), black (silver), green (copper). Rancidity: oxidised fats and oils; antioxidants, airtight containers, nitrogen.",
+   "ncert": "NCERT 1.3"
+  },
+  "S9": {
+   "name": "Board traps (assertion-reason, mixed)",
+   "tip": "Read A and R separately, then ask whether R explains A. Decomposition products can be compounds (MgCO₃ → MgO + CO₂).",
+   "ncert": "NCERT 1.2; CBSE SQP 2026-27 Q29"
+  }
+ },
+ "questions": [
+  {
+   "id": "q01",
+   "subtopic": "S1",
+   "level": "L1",
+   "pattern": "T1",
+   "type": "mcq",
+   "question": "Which of these is a physical change, not a chemical reaction?",
+   "answer": "D",
+   "explanation": "Only the spacing of crystals in the skin changes; no new substance (SQP 2026-27 Q17 type).",
+   "remediation": "Video part 1.",
+   "options": [
+    "Milk turning sour",
+    "Burning a magnesium ribbon",
+    "Iron rusting in moist air",
+    "A chameleon changing its skin colour"
+   ]
+  },
+  {
+   "id": "q02",
+   "subtopic": "S1",
+   "level": "L1",
+   "pattern": "T1",
+   "type": "mcq",
+   "question": "A magnesium ribbon burns in air with:",
+   "answer": "C",
+   "explanation": "NCERT Activity 1.1: 2Mg + O₂ → 2MgO.",
+   "remediation": "Video part 1.",
+   "options": [
+    "a yellow flame, leaving MgO₂",
+    "no flame, leaving Mg(OH)₂",
+    "a dazzling white flame, leaving a white powder (MgO)",
+    "a blue flame, leaving black CuO"
+   ]
+  },
+  {
+   "id": "q03",
+   "subtopic": "S1",
+   "level": "L2",
+   "pattern": "T1",
+   "type": "mcq",
+   "question": "Why is a magnesium ribbon rubbed with sandpaper before burning?",
+   "answer": "D",
+   "explanation": "NCERT Ch 3: magnesium is covered with a thin layer of oxide.",
+   "remediation": "Video part 1.",
+   "options": [
+    "To make it heavier",
+    "To add oxygen to it",
+    "To make it conduct electricity",
+    "To remove the thin oxide layer on its surface"
+   ]
+  },
+  {
+   "id": "q04",
+   "subtopic": "S1",
+   "level": "L2",
+   "pattern": "T1",
+   "type": "mcq",
+   "question": "Lead nitrate solution is mixed with potassium iodide solution. You observe:",
+   "answer": "A",
+   "explanation": "Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃ (yellow PbI₂, CBSE 2024 marking scheme).",
+   "remediation": "Video part 1.",
+   "options": [
+    "a yellow precipitate of lead iodide",
+    "a white precipitate of barium sulphate",
+    "brown fumes of nitrogen dioxide",
+    "a green solution of iron sulphate"
+   ]
+  },
+  {
+   "id": "q05",
+   "subtopic": "S2",
+   "level": "L2",
+   "pattern": "T2",
+   "type": "numeric",
+   "question": "Balance with the smallest whole numbers: __ Al + 3O₂ → 2Al₂O₃. What is the coefficient of Al?",
+   "answer": "4",
+   "explanation": "4Al + 3O₂ → 2Al₂O₃: Al 4 = 4, O 6 = 6.",
+   "remediation": "Video part 2."
+  },
+  {
+   "id": "q06",
+   "subtopic": "S2",
+   "level": "L2",
+   "pattern": "T2",
+   "type": "numeric",
+   "question": "Iron reacts with steam: Fe + H₂O → Fe₃O₄ + H₂. In the balanced equation (smallest whole numbers), what is the coefficient of H₂O?",
+   "answer": "4",
+   "explanation": "3Fe + 4H₂O → Fe₃O₄ + 4H₂ (NCERT Eq. 1.9).",
+   "remediation": "Video part 2."
+  },
+  {
+   "id": "q07",
+   "subtopic": "S2",
+   "level": "L1",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "In a chemical equation, the state symbol (aq) means:",
+   "answer": "A",
+   "explanation": "NCERT Step VII: (s), (l), (g), (aq).",
+   "remediation": "Video part 2.",
+   "options": [
+    "a solution in water",
+    "gas",
+    "pure liquid",
+    "solid"
+   ]
+  },
+  {
+   "id": "q08",
+   "subtopic": "S2",
+   "level": "L2",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "Which of these equations is balanced?",
+   "answer": "B",
+   "explanation": "Count Ag, Cl, N, O on both sides (SQP 2026-27 Q29 type).",
+   "remediation": "Video part 2.",
+   "options": [
+    "MgCl₂ + AgNO₃ → AgCl + Mg(NO₃)₂",
+    "MgCl₂ + 2AgNO₃ → 2AgCl + Mg(NO₃)₂",
+    "2Al + H₂SO₄ → Al₂(SO₄)₃ + H₂",
+    "Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂"
+   ]
+  },
+  {
+   "id": "q09",
+   "subtopic": "S2",
+   "level": "L3",
+   "pattern": "T2",
+   "type": "mcq",
+   "question": "To balance oxygen in Fe + H₂O → Fe₃O₄ + H₂, a student writes Fe + H₂O₄ → Fe₃O₄ + H₂. The mistake is:",
+   "answer": "B",
+   "explanation": "Write 4H₂O, never H₂O₄ (NCERT Step III).",
+   "remediation": "Video part 2.",
+   "options": [
+    "there is no mistake",
+    "a formula was changed instead of a coefficient",
+    "the arrow points the wrong way",
+    "state symbols are missing"
+   ]
+  },
+  {
+   "id": "q10",
+   "subtopic": "S2",
+   "level": "L3",
+   "pattern": "T2",
+   "type": "numeric",
+   "question": "Balance N₂ + H₂ → NH₃ using the smallest whole numbers. What is the sum of all the coefficients?",
+   "answer": "6",
+   "explanation": "N₂ + 3H₂ → 2NH₃: 1 + 3 + 2 = 6.",
+   "remediation": "Video part 2."
+  },
+  {
+   "id": "q11",
+   "subtopic": "S3",
+   "level": "L1",
+   "pattern": "T3",
+   "type": "mcq",
+   "question": "CaO + H₂O → Ca(OH)₂ + heat is:",
+   "answer": "D",
+   "explanation": "Single product, heat released (NCERT Activity 1.4).",
+   "remediation": "Video part 3.",
+   "options": [
+    "a decomposition reaction that is endothermic",
+    "a displacement reaction",
+    "a double displacement reaction",
+    "a combination reaction that is exothermic"
+   ]
+  },
+  {
+   "id": "q12",
+   "subtopic": "S3",
+   "level": "L2",
+   "pattern": "T3",
+   "type": "mcq",
+   "question": "Which of these is an exothermic process?",
+   "answer": "C",
+   "explanation": "Glucose + oxygen → CO₂ + H₂O + energy (NCERT Eq. 1.18).",
+   "remediation": "Video part 3.",
+   "options": [
+    "Electrolysis of water",
+    "Silver chloride turning grey in sunlight",
+    "Respiration",
+    "Heating calcium carbonate"
+   ]
+  },
+  {
+   "id": "q13",
+   "subtopic": "S3",
+   "level": "L2",
+   "pattern": "T3",
+   "type": "mcq",
+   "question": "Calcium oxide is commonly called:",
+   "answer": "C",
+   "explanation": "Quick lime = CaO; slaked lime = Ca(OH)₂.",
+   "remediation": "Video part 3.",
+   "options": [
+    "marble",
+    "slaked lime",
+    "quick lime",
+    "limestone"
+   ]
+  },
+  {
+   "id": "q14",
+   "subtopic": "S3",
+   "level": "L3",
+   "pattern": "T9",
+   "type": "ar",
+   "question": "Choose the correct option.",
+   "answer": "A",
+   "explanation": "C + O₂ → CO₂: one product, and R is the definition.",
+   "remediation": "Video part 3.",
+   "assertion": "Burning of coal is a combination reaction.",
+   "reason": "In a combination reaction, two or more substances combine to form a single product.",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ]
+  },
+  {
+   "id": "q15",
+   "subtopic": "S4",
+   "level": "L1",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "Green ferrous sulphate crystals are heated in a dry boiling tube. What do you notice?",
+   "answer": "D",
+   "explanation": "2FeSO₄ → Fe₂O₃ + SO₂ + SO₃ (NCERT Activity 1.5).",
+   "remediation": "Video part 4.",
+   "options": [
+    "A brown gas is given off and the crystals turn yellow",
+    "Nothing happens",
+    "The crystals melt and turn blue",
+    "The green colour changes and there is a smell of burning sulphur"
+   ]
+  },
+  {
+   "id": "q16",
+   "subtopic": "S4",
+   "level": "L2",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "In which decomposition is light the source of energy?",
+   "answer": "A",
+   "explanation": "Silver bromide in sunlight (NCERT Eq. 1.23).",
+   "remediation": "Video part 4.",
+   "options": [
+    "2AgBr → 2Ag + Br₂",
+    "CaCO₃ → CaO + CO₂",
+    "2H₂O → 2H₂ + O₂",
+    "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂"
+   ]
+  },
+  {
+   "id": "q17",
+   "subtopic": "S4",
+   "level": "L2",
+   "pattern": "T4",
+   "type": "numeric",
+   "question": "In the electrolysis of water, 40 mL of hydrogen is collected. How many mL of oxygen are collected at the same time?",
+   "answer": "20",
+   "explanation": "H₂ : O₂ = 2 : 1 by volume (2H₂O → 2H₂ + O₂).",
+   "remediation": "Video part 4."
+  },
+  {
+   "id": "q18",
+   "subtopic": "S4",
+   "level": "L3",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "The mass ratio of hydrogen to oxygen given off in the electrolysis of water is:",
+   "answer": "A",
+   "explanation": "2H₂ = 4 g, O₂ = 32 g → 1 : 8 (2025 board type).",
+   "remediation": "Video part 4.",
+   "options": [
+    "1 : 8",
+    "8 : 1",
+    "2 : 1",
+    "1 : 2"
+   ]
+  },
+  {
+   "id": "q19",
+   "subtopic": "S4",
+   "level": "L2",
+   "pattern": "T4",
+   "type": "mcq",
+   "question": "The brown fumes seen when lead nitrate is heated are:",
+   "answer": "A",
+   "explanation": "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂ (NCERT Activity 1.6).",
+   "remediation": "Video part 4.",
+   "options": [
+    "nitrogen dioxide",
+    "lead oxide",
+    "nitrogen",
+    "oxygen"
+   ]
+  },
+  {
+   "id": "q20",
+   "subtopic": "S4",
+   "level": "L3",
+   "pattern": "T4",
+   "type": "numeric",
+   "question": "2Pb(NO₃)₂ → 2PbO + x NO₂ + O₂. Find x so that the equation is balanced.",
+   "answer": "4",
+   "explanation": "N: 4 on the left → 4NO₂; O: 12 = 2 + 8 + 2.",
+   "remediation": "Video part 4."
+  },
+  {
+   "id": "q21",
+   "subtopic": "S5",
+   "level": "L1",
+   "pattern": "T5",
+   "type": "mcq",
+   "question": "Fe + CuSO₄ → FeSO₄ + Cu is an example of:",
+   "answer": "D",
+   "explanation": "Iron displaces copper (NCERT Eq. 1.24).",
+   "remediation": "Video part 5.",
+   "options": [
+    "double displacement",
+    "combination",
+    "decomposition",
+    "displacement"
+   ]
+  },
+  {
+   "id": "q22",
+   "subtopic": "S5",
+   "level": "L2",
+   "pattern": "T5",
+   "type": "mcq",
+   "question": "Iron nails are kept in copper sulphate solution for 20 minutes. What is seen?",
+   "answer": "C",
+   "explanation": "NCERT Activity 1.9.",
+   "remediation": "Video part 5.",
+   "options": [
+    "No change at all",
+    "The nails dissolve completely",
+    "The nails turn brownish and the blue colour fades",
+    "The nails turn silvery and the blue colour deepens"
+   ]
+  },
+  {
+   "id": "q23",
+   "subtopic": "S5",
+   "level": "L3",
+   "pattern": "T5",
+   "type": "mcq",
+   "question": "Iron filings are added to magnesium sulphate solution. What happens?",
+   "answer": "D",
+   "explanation": "CBSE SQP 2026-27 Q29 B marking scheme.",
+   "remediation": "Video part 5.",
+   "options": [
+    "The solution turns green as iron sulphate forms",
+    "Magnesium is deposited on the filings",
+    "Hydrogen gas bubbles out",
+    "No reaction, because iron is less reactive than magnesium"
+   ]
+  },
+  {
+   "id": "q24",
+   "subtopic": "S5",
+   "level": "L2",
+   "pattern": "T5",
+   "type": "mcq",
+   "question": "Fe₂O₃ + 2Al → Al₂O₃ + 2Fe is an example of:",
+   "answer": "D",
+   "explanation": "Aluminium displaces iron from its oxide (NCERT Exercise 2 type).",
+   "remediation": "Video part 5.",
+   "options": [
+    "a combination reaction",
+    "a double displacement reaction",
+    "a decomposition reaction",
+    "a displacement reaction"
+   ]
+  },
+  {
+   "id": "q25",
+   "subtopic": "S6",
+   "level": "L1",
+   "pattern": "T6",
+   "type": "mcq",
+   "question": "In Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl, the precipitate is:",
+   "answer": "B",
+   "explanation": "NCERT Activity 1.10.",
+   "remediation": "Video part 5.",
+   "options": [
+    "blue copper sulphate",
+    "white barium sulphate",
+    "white sodium chloride",
+    "yellow lead iodide"
+   ]
+  },
+  {
+   "id": "q26",
+   "subtopic": "S6",
+   "level": "L2",
+   "pattern": "T6",
+   "type": "mcq",
+   "question": "A reaction in which two compounds exchange ions is called:",
+   "answer": "B",
+   "explanation": "NCERT 1.2.4.",
+   "remediation": "Video part 5.",
+   "options": [
+    "displacement",
+    "double displacement",
+    "combination",
+    "decomposition"
+   ]
+  },
+  {
+   "id": "q27",
+   "subtopic": "S6",
+   "level": "L2",
+   "pattern": "T6",
+   "type": "numeric",
+   "question": "Balance: BaCl₂ + Al₂(SO₄)₃ → BaSO₄ + AlCl₃ (smallest whole numbers). What is the coefficient of BaSO₄?",
+   "answer": "3",
+   "explanation": "3BaCl₂ + Al₂(SO₄)₃ → 3BaSO₄ + 2AlCl₃.",
+   "remediation": "Video part 5."
+  },
+  {
+   "id": "q28",
+   "subtopic": "S6",
+   "level": "L3",
+   "pattern": "T9",
+   "type": "ar",
+   "question": "Choose the correct option.",
+   "answer": "A",
+   "explanation": "A reaction that gives a precipitate is a precipitation reaction; PbI₂ is the yellow precipitate.",
+   "remediation": "Video part 5.",
+   "assertion": "Mixing lead nitrate and potassium iodide solutions is a precipitation reaction.",
+   "reason": "An insoluble yellow solid, lead iodide, is formed.",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ]
+  },
+  {
+   "id": "q29",
+   "subtopic": "S7",
+   "level": "L1",
+   "pattern": "T7",
+   "type": "mcq",
+   "question": "Oxidation is:",
+   "answer": "B",
+   "explanation": "NCERT 1.2.5 summary.",
+   "remediation": "Video part 6.",
+   "options": [
+    "loss of both oxygen and hydrogen",
+    "gain of oxygen or loss of hydrogen",
+    "loss of oxygen or gain of hydrogen",
+    "gain of both oxygen and hydrogen"
+   ]
+  },
+  {
+   "id": "q30",
+   "subtopic": "S7",
+   "level": "L2",
+   "pattern": "T7",
+   "type": "mcq",
+   "question": "In CuO + H₂ → Cu + H₂O:",
+   "answer": "C",
+   "explanation": "CuO loses oxygen; H₂ gains oxygen.",
+   "remediation": "Video part 6.",
+   "options": [
+    "both are oxidised",
+    "it is not a redox reaction",
+    "CuO is reduced and H₂ is oxidised",
+    "CuO is oxidised and H₂ is reduced"
+   ]
+  },
+  {
+   "id": "q31",
+   "subtopic": "S7",
+   "level": "L2",
+   "pattern": "T7",
+   "type": "mcq",
+   "question": "MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂ is a redox reaction because:",
+   "answer": "D",
+   "explanation": "NCERT Eq. 1.32 (2024 board type).",
+   "remediation": "Video part 6.",
+   "options": [
+    "MnO₂ is oxidised and HCl is reduced",
+    "only HCl is reduced",
+    "only MnO₂ is oxidised",
+    "HCl is oxidised and MnO₂ is reduced"
+   ]
+  },
+  {
+   "id": "q32",
+   "subtopic": "S7",
+   "level": "L3",
+   "pattern": "T7",
+   "type": "mcq",
+   "question": "For 2PbO + C → 2Pb + CO₂, which statements are INCORRECT? (a) Lead is getting reduced. (b) Carbon dioxide is getting oxidised. (c) Carbon is getting oxidised. (d) Lead oxide is getting reduced.",
+   "answer": "A",
+   "explanation": "Lead oxide (not lead) is reduced; carbon (not CO₂) is oxidised.",
+   "remediation": "Video part 6.",
+   "options": [
+    "(a) and (b)",
+    "(a) and (c)",
+    "(a), (b) and (c)",
+    "all"
+   ]
+  },
+  {
+   "id": "q33",
+   "subtopic": "S7",
+   "level": "L2",
+   "pattern": "T7",
+   "type": "mcq",
+   "question": "Copper powder heated in a china dish becomes coated with:",
+   "answer": "B",
+   "explanation": "2Cu + O₂ → 2CuO (NCERT Activity 1.11).",
+   "remediation": "Video part 6.",
+   "options": [
+    "blue copper hydroxide",
+    "black copper(II) oxide",
+    "green copper carbonate",
+    "white copper sulphate"
+   ]
+  },
+  {
+   "id": "q34",
+   "subtopic": "S7",
+   "level": "L4",
+   "pattern": "T7",
+   "type": "mcq",
+   "question": "In 2H₂S + SO₂ → 3S + 2H₂O, which substance is oxidised?",
+   "answer": "C",
+   "explanation": "Loss of hydrogen = oxidation; SO₂ loses oxygen, so it is reduced.",
+   "remediation": "Video part 6.",
+   "options": [
+    "H₂O, because it gains hydrogen",
+    "S, because it is an element",
+    "H₂S, because it loses hydrogen",
+    "SO₂, because it loses oxygen"
+   ]
+  },
+  {
+   "id": "q35",
+   "subtopic": "S8",
+   "level": "L1",
+   "pattern": "T8",
+   "type": "mcq",
+   "question": "The reddish-brown coating that forms on iron left in moist air is called:",
+   "answer": "D",
+   "explanation": "NCERT 1.3.1.",
+   "remediation": "Video part 7.",
+   "options": [
+    "patina of silver",
+    "rancidity",
+    "precipitate",
+    "rust"
+   ]
+  },
+  {
+   "id": "q36",
+   "subtopic": "S8",
+   "level": "L1",
+   "pattern": "T8",
+   "type": "mcq",
+   "question": "When copper corrodes, the coating formed on it is:",
+   "answer": "B",
+   "explanation": "NCERT 1.3.1: green coating on copper, black on silver.",
+   "remediation": "Video part 7.",
+   "options": [
+    "black",
+    "green",
+    "white",
+    "reddish-brown"
+   ]
+  },
+  {
+   "id": "q37",
+   "subtopic": "S8",
+   "level": "L2",
+   "pattern": "T8",
+   "type": "mcq",
+   "question": "Bags of chips are flushed with nitrogen in order to:",
+   "answer": "B",
+   "explanation": "Prevents rancidity (NCERT 1.3.2; SQP 2026-27 Q22).",
+   "remediation": "Video part 7.",
+   "options": [
+    "make the bag heavier",
+    "prevent the oils and fats from getting oxidised",
+    "make the chips crispier by adding nitrogen to them",
+    "add flavour"
+   ]
+  },
+  {
+   "id": "q38",
+   "subtopic": "S8",
+   "level": "L2",
+   "pattern": "T8",
+   "type": "mcq",
+   "question": "Which of these does NOT help to slow down rancidity?",
+   "answer": "B",
+   "explanation": "Air supplies the oxygen that oxidises fats.",
+   "remediation": "Video part 7.",
+   "options": [
+    "Flushing packets with nitrogen",
+    "Keeping oily food open to the air",
+    "Adding antioxidants",
+    "Keeping food in airtight containers"
+   ]
+  },
+  {
+   "id": "q39",
+   "subtopic": "S9",
+   "level": "L3",
+   "pattern": "T9",
+   "type": "ar",
+   "question": "Choose the correct option.",
+   "answer": "B",
+   "explanation": "Both true, but R does not explain A (CBSE 2025 marking scheme, 31/1/1 Q17 type).",
+   "remediation": "Video part 8.",
+   "assertion": "Decomposition reactions are generally endothermic.",
+   "reason": "Decomposition of vegetable matter into compost is exothermic.",
+   "options": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ]
+  },
+  {
+   "id": "q40",
+   "subtopic": "S9",
+   "level": "L4",
+   "pattern": "T9",
+   "type": "mcq",
+   "question": "Which statement about MgCO₃ → MgO + CO₂ (on heating) is correct?",
+   "answer": "A",
+   "explanation": "CBSE SQP 2026-27 Q29 B marking scheme.",
+   "remediation": "Video part 8.",
+   "options": [
+    "It is a decomposition reaction, even though both products are compounds",
+    "It is not a decomposition reaction, because the products are compounds",
+    "It is a combination reaction",
+    "It is a displacement reaction"
+   ]
+  }
+ ],
+ "class": "10",
+ "subject": "Science",
+ "board": "CBSE"
+}
